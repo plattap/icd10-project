@@ -16,3 +16,10 @@ export type IssueReport = {
   message: string;
   created_at: string;
 };
+
+export type IssueReportInsert = {
+  name: string;
+  contact: string;
+  chapter: string;
+  message: string;
+};
